@@ -20,7 +20,6 @@
 // LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 // OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 // WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
 package de.undercouch.actson.buffer;
 
 /**
@@ -30,11 +29,11 @@ package de.undercouch.actson.buffer;
  * @since 2.1.0
  */
 public class DefaultBufferProvider implements BufferProvider {
-  private final DefaultBuffer currentValue = new DefaultBuffer();
 
-  @Override
-  public Buffer newBuffer() {
-    currentValue.setLength(0);
-    return currentValue;
-  }
+    private final DefaultBuffer currentValue = new DefaultBuffer();
+
+    @Override
+    public Buffer newBuffer() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }
